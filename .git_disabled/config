@@ -1,0 +1,25 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "upstream"]
+	url = https://github.com/github/spec-kit.git
+	fetch = +refs/heads/*:refs/remotes/upstream/*
+[branch "main"]
+	remote = upstream
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+	vscode-merge-base = origin/main
+[branch "copilot/vscode1758741897691"]
+	github-pr-base-branch = "github#spec-kit#main"
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/copilot/vscode1758741897691
+	remote = upstream
+	merge = refs/heads/copilot/vscode1758741897691
+	github-pr-owner-number = "github#spec-kit#556"
+	vscode-merge-base = upstream/main
+[remote "origin"]
+	url = https://github.com/Cyptopimpinainteazy/spec-kit.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
